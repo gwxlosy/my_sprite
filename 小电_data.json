@@ -1,0 +1,9 @@
+{
+    "name": "小电",
+    "energy": 100.0,
+    "hunger": 0.0,
+    "mood": 100.0,
+    "is_sleeping": false,
+    "is_system_forced_sleep": false,
+    "last_saved": "2026-03-27T17:16:42.764152"
+}
